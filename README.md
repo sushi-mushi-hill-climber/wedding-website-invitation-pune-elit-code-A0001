@@ -7,7 +7,7 @@ A responsive, luxury Marathi wedding invitation website featuring a wax-seal ope
 ## 📁 Project Structure
 
 ```text
-Mahesh-Gauravi-Wedding/
+wedding-invitation/
 ├── index.html                      # Main invitation markup & SEO/WhatsApp meta tags
 ├── config.js                       # Central configuration (names, dates, venues, media)
 ├── styles.css                      # Royal ivory/burgundy/gold theme, pile & celebration CSS
@@ -74,7 +74,7 @@ The invitation automatically evolves across **three phases** controlled by `upda
 Open `index.html` directly, or run a local server for smooth audio/image loading:
 
 ```bash
-cd Mahesh-Gauravi-Wedding
+cd wedding-invitation
 python3 -m http.server 8080
 ```
 Then visit `http://localhost:8080`.
